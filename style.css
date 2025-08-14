@@ -27,7 +27,7 @@ a:hover{text-decoration:underline}
 .hero{padding:3.5rem 0 2.5rem;background:
   radial-gradient(1100px 500px at 30% -10%, rgba(34,211,238,.12), transparent),
   radial-gradient(800px 400px at 90% 0%, rgba(56,189,248,.10), transparent)}
-.lead{font-size:1.05rem;color:#dbeafe}
+.lead{font-size:1.05rem;color:#3582e6}
 .grid-2{display:grid;gap:1.5rem;grid-template-columns:1.2fr .8fr}
 @media (max-width:900px){.grid-2{grid-template-columns:1fr}}
 

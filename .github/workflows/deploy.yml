@@ -23,6 +23,6 @@ jobs:
         with:
           token: ${{ secrets.PAT_TOKEN }}  # tu PAT desde secrets
           branch: gh-pages                  # rama de publicación
-          folder: .                         # publica lo de la raíz (index.html, style.css, logo.png)
+          folder: .                         # publica lo de la raíz
           clean: true
           commit-message: "Deploy OjoVeci (Pages + PAT)"
