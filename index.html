@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OjoVeci — La Voz del Barrio</title>
+  <meta name="description" content="OjoVeci: alertas vecinales en tiempo real. Demo desplegada con GitHub Actions + Token PAT." />
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="icon" href="./logo1.png" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al Contenido</a>
+
+  <header class="topbar">
+    <div class="container nav">
+      <div class="brand">
+        <img src="./logo1.png" alt="Logo OjoVeci" class="brand-logo" />
+        <strong>OjoVeci</strong>
+        <span class="tagline">La Voz del Barrio</span>
+      </div>
+      <nav aria-label="Navegación principal">
+        <ul class="menu">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#alertas">Alertas</a></li>
+          <li><a href="#funciones">Funciones</a></li>
+          <li><a href="#pipeline">CI/CD</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+      <div class="container grid-2">
+        <div>
+          <h1>OjoVeci — Seguridad y comunidad en tiempo real</h1>
+          <p class="lead">
+            Reporta <strong>robo, incendio, accidente, luz/agua</strong> y <strong>mascota perdida</strong> con un toque.
+            Conéctate por <strong>códigos de barrio</strong> y recibe notificaciones al instante.
+          </p>
+          <ul class="bullets">
+            <li>App minimalista para adultos mayores</li>
+            <li>Alertas geolocalizadas y chat barrial sin spam</li>
+            <li>Arquitectura con CI/CD: despliegues rápidos y seguros</li>
+          </ul>
+          <a class="btn" href="#alertas">Ver tipos de alertas</a>
+        </div>
+        <div class="card">
+          <h2>Demo técnica</h2>
+          <ul class="checklist">
+            <li>Workflow: <code>.github/workflows/deploy.yml</code></li>
+            <li>Acción: <code>github-pages-deploy-action@v4</code></li>
+            <li>Token manual en <code>secrets.PAGES_TOKEN</code></li>
+            <li>Publicación a <code>gh-pages</code></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ALERTAS -->
+    <section id="alertas" class="section alt">
+      <div class="container">
+        <h2>Tipos de alertas</h2>
+        <div class="features">
+          <article class="feature"><h3>Robo</h3><p>Notificación inmediata a vecinos cercanos, con foto y ubicación.</p></article>
+          <article class="feature"><h3>Incendio</h3><p>Prioridad alta y contacto rápido a bomberos.</p></article>
+          <article class="feature"><h3>Accidente</h3><p>Aviso a vecinos y números de emergencia, con mapa.</p></article>
+          <article class="feature"><h3>Luz / Agua</h3><p>Reportes de cortes y fallas; historial por zona.</p></article>
+          <article class="feature"><h3>Mascota perdida</h3><p>Foto, descripción y zona para búsqueda efectiva.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FUNCIONES -->
+    <section id="funciones" class="section">
+      <div class="container grid-2">
+        <div>
+          <h2>Funciones clave</h2>
+          <ul class="bullets">
+            <li>Login/registro seguro</li>
+            <li>Mapa por códigos de barrio</li>
+            <li>Chat vecinal moderado</li>
+            <li>Notificaciones push</li>
+            <li>Panel de administración</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Buenas prácticas</h3>
+          <ul class="bullets">
+            <li>Validaciones de inputs</li>
+            <li>Roles y permisos</li>
+            <li>Logs y auditoría</li>
+            <li>Backups y monitoreo</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PIPELINE -->
+    <section id="pipeline" class="section">
+      <div class="container">
+        <h2>Pipeline CI/CD (Pages + PAT)</h2>
+        <ol class="steps">
+          <li><strong>Commit a <code>main</code></strong> con este sitio.</li>
+          <li><strong>GitHub Actions</strong> se dispara por <code>push</code> o manual.</li>
+          <li><strong>Deploy</strong> empuja a <code>gh-pages</code> usando el PAT.</li>
+          <li><strong>GitHub Pages</strong> sirve el sitio desde <code>gh-pages</code>.</li>
+        </ol>
+        <p class="note">Usa rutas relativas (<code>./style.css</code>, <code>./logo1.png</code>) para que funcione en <em>usuario.github.io/repo</em>.</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section alt">
+      <div class="container">
+        <h2>FAQ</h2>
+        <details><summary>¿Por qué usar un token manual (PAT)?</summary><p>Más flexibilidad (entre repos y fuera de Actions). Se guarda en <code>secrets</code> por seguridad.</p></details>
+        <details><summary>¿Puedo publicar un build (Vite/React)?</summary><p>Sí. Cambia <code>folder</code> a la carpeta generada (p. ej. <code>dist</code>).</p></details>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section">
+      <div class="container">
+        <h2>Contacto</h2>
+        <p>Demo OjoVeci — Despliegue con GitHub Actions + Token (PAT).</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <small>© 2025 · OjoVeci — La Voz del Barrio</small>
+    </div>
+  </footer>
+</body>
+</html>
